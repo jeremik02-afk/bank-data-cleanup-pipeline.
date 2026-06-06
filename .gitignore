@@ -1,6 +1,0 @@
-output/transacciones_limpias.csv
-
-pycache/
-*.pyc
-.ipynb_checkpoints/
-.env
