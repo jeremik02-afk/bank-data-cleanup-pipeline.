@@ -1,0 +1,1 @@
+id_transaccion,fecha,cliente_id,tipo_transaccion,monto,moneda,estado,sucursal,tasa,monto_equivalente_USD,categoria_monto,anio_mes
