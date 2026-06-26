@@ -193,7 +193,5 @@ Desarrollado por:
 - José Muñoz
 - Grethel Halphen
 
----
-
-**Proyecto académico de Big Data y Ciencia de Datos.**
+Proyecto académico de Big Data y Ciencia de Datos.
 
