@@ -1,4 +1,3 @@
-````markdown
 # 🏦 Bank Data Cleanup Pipeline
 
 Transforma datos financieros desordenados en información confiable.
@@ -21,13 +20,13 @@ El objetivo es obtener un dataset limpio, consistente y listo para ser utilizado
 - 📊 Clasificación de transacciones según su valor.
 - 📈 Generación de resúmenes y estadísticas operativas.
 - 🚨 Detección de valores atípicos (Outliers) mediante el método IQR.
-- 💾 Exportación de un dataset limpio y de un archivo independiente con los outliers.
+- 💾 Exportación del dataset limpio y de un archivo independiente con los outliers.
 
 ---
 
 ## 🗂️ Arquitectura del Proyecto
 
-```text
+```
 bank-data-cleanup-pipeline/
 │
 ├── data/
@@ -47,113 +46,116 @@ bank-data-cleanup-pipeline/
 │
 ├── .gitignore
 └── README.md
-````
+```
 
 ---
 
-## 📂 Descripción de carpetas
+## 📂 Descripción de Carpetas
 
-### `data/`
+### 📁 data/
 
 Contiene el dataset original utilizado durante el proceso de limpieza.
 
-### `src/`
+### 📁 src/
 
 Contiene los notebooks encargados de generar los datos y ejecutar el proceso de limpieza y análisis.
 
-### `output/`
+### 📁 output/
 
-Almacena los archivos generados durante el procesamiento:
+Almacena los archivos generados por el pipeline:
 
-* `transacciones_limpias.csv`
-* `outliers_transacciones.csv`
+- `transacciones_limpias.csv`
+- `outliers_transacciones.csv`
 
-### `docs/`
+### 📁 docs/
 
-Contiene la documentación del proyecto, incluyendo pseudocódigo y diagramas de flujo.
+Contiene la documentación del proyecto, incluyendo el pseudocódigo y el diagrama de flujo.
 
 ---
 
 ## 🛠️ Tecnologías Utilizadas
 
-* Visual Studio Code
-* Python
-* pandas
-* NumPy
-* Jupyter Notebook
-* Git
-* GitLab
+- Visual Studio Code
+- Python
+- pandas
+- NumPy
+- Jupyter Notebook
+- Git
+- GitLab
 
 ---
 
 ## 📋 Requisitos
 
-Instalar las siguientes dependencias:
+Instalar las siguientes herramientas y librerías:
 
-* Python
-* pandas
-* NumPy
-* Jupyter Lab
+- Python
+- pandas
+- NumPy
+- JupyterLab
 
-También puede instalarse mediante:
+También puedes instalar las dependencias ejecutando:
 
-```bash
+```
 pip install pandas numpy jupyterlab
 ```
 
 ---
 
-## ℹ️ Instrucciones de Uso
+## ▶️ Instrucciones de Uso
 
 1. Clonar el repositorio.
 
-```bash
-git clone <https://gitlab.com/big-data-itse/bank-data-cleanup-pipeline.git>
+```
+git clone <URL_DEL_REPOSITORIO>
 ```
 
-2. Acceder a la carpeta del proyecto.
+2. Entrar a la carpeta del proyecto.
 
-```bash
+```
 cd bank-data-cleanup-pipeline
 ```
 
-3. Ejecutar `01_generacion_datos.ipynb` para generar el dataset.
+3. Ejecutar el notebook **01_generacion_datos.ipynb** para generar el dataset.
 
-4. Ejecutar `02_limpieza_datos.ipynb` para realizar el proceso de limpieza y análisis.
+4. Ejecutar el notebook **02_limpieza_datos.ipynb** para realizar el proceso de limpieza y análisis.
 
-5. Consultar los archivos generados en la carpeta `output/`.
+5. Los archivos generados estarán disponibles en la carpeta:
+
+```
+output/
+```
 
 ---
 
 ## 🚀 Flujo de la Aplicación
 
-El proyecto se ejecuta en dos etapas principales.
+El proyecto se desarrolla en dos etapas principales.
 
-### 1. Generación de datos
+### 1️⃣ Generación de Datos
 
-Se crea un conjunto de transacciones bancarias que incluye situaciones comunes encontradas en datos reales, como:
+Se crea un conjunto de transacciones bancarias con situaciones comunes encontradas en datos reales, como:
 
-* Valores faltantes.
-* Registros duplicados.
-* Diferentes formatos de fecha.
-* Inconsistencias en textos.
-* Errores de captura.
+- Valores faltantes.
+- Registros duplicados.
+- Diferentes formatos de fecha.
+- Inconsistencias en textos.
+- Errores de captura.
 
-### 2. Limpieza y análisis
+### 2️⃣ Limpieza y Análisis
 
 Posteriormente el sistema:
 
-* Inspecciona la calidad de los datos.
-* Elimina registros duplicados.
-* Corrige inconsistencias.
-* Estandariza formatos.
-* Completa información faltante cuando es posible.
-* Descarta registros inválidos.
-* Crea nuevas variables derivadas.
-* Genera indicadores y estadísticas de resumen.
-* Detecta valores atípicos utilizando el método IQR.
-* Exporta un dataset limpio.
-* Exporta un archivo independiente con los outliers detectados.
+- Inspecciona la calidad de los datos.
+- Elimina registros duplicados.
+- Corrige inconsistencias de texto.
+- Convierte fechas y montos al formato adecuado.
+- Trata valores faltantes.
+- Crea nuevas variables derivadas.
+- Genera estadísticas descriptivas.
+- Detecta valores atípicos mediante el método IQR.
+- Exporta el dataset limpio.
+- Exporta un archivo independiente con los outliers detectados.
 
 ---
 
@@ -161,7 +163,7 @@ Posteriormente el sistema:
 
 Al finalizar el proceso se generan los siguientes archivos:
 
-```text
+```
 output/
 ├── transacciones_limpias.csv
 └── outliers_transacciones.csv
@@ -173,10 +175,10 @@ Estos archivos contienen información consistente y preparada para análisis fin
 
 ## 🎯 Casos de Uso
 
-* Prácticas de limpieza de datos.
-* Aprendizaje de Python y pandas.
-* Proyectos académicos de Big Data.
-* Preparación de datos para análisis financiero.
+- Prácticas de limpieza de datos con Python.
+- Aprendizaje de pandas y NumPy.
+- Proyectos académicos de Big Data.
+- Preparación de datos para análisis financiero.
 
 ---
 
@@ -184,17 +186,14 @@ Estos archivos contienen información consistente y preparada para análisis fin
 
 Desarrollado por:
 
-* Alexis Castillo
-* Jeremik Gittens
-* Hindur González
-* Juan Dabid Solis
-* José Muñoz
-* Grethel Halphen
+- Alexis Castillo
+- Jeremik Gittens
+- Hindur González
+- Juan Dabid Solis
+- José Muñoz
+- Grethel Halphen
 
 ---
 
-Proyecto académico de **Big Data y Ciencia de Datos**.
-
-```
-```
+**Proyecto académico de Big Data y Ciencia de Datos.**
 
