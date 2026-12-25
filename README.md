@@ -97,7 +97,7 @@ Instalar las siguientes herramientas y librerías:
 También puedes instalar las dependencias ejecutando:
 
 ```
-pip install pandas numpy jupyterlab
+python -m pip install -r requirements.txt
 ```
 
 ---
@@ -107,7 +107,7 @@ pip install pandas numpy jupyterlab
 1. Clonar el repositorio.
 
 ```
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/jeremik02-afk/bank-data-cleanup-pipeline..git bank-data-cleanup-pipeline
 ```
 
 2. Entrar a la carpeta del proyecto.
@@ -127,6 +127,10 @@ output/
 ```
 
 ---
+
+## Verificación automatizada
+
+Ejecuta `python -m unittest discover -s tests -v` desde la raíz. La prueba genera datos sintéticos en un directorio temporal, ejecuta ambos notebooks y comprueba IDs únicos, fechas válidas, montos no negativos y salida de outliers. No sobrescribe los archivos del repositorio. Las tasas de cambio son fijas y didácticas, no cotizaciones actuales.
 
 ## 🚀 Flujo de la Aplicación
 
