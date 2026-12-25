@@ -128,6 +128,15 @@ output/
 
 ---
 
+## Ejecución de portafolio (CLI o Docker)
+
+Desde la raíz, con pandas y NumPy instalados, ejecuta `python run_pipeline.py --output output`. El programa ejecuta los notebooks originales en un espacio temporal y copia únicamente los CSV resultantes a la ruta indicada. Los datos de entrada son sintéticos.
+
+```bash
+docker build -t bank-cleanup .
+docker run --rm -v "$PWD/output:/output" bank-cleanup
+```
+
 ## Verificación automatizada
 
 Ejecuta `python -m unittest discover -s tests -v` desde la raíz. La prueba genera datos sintéticos en un directorio temporal, ejecuta ambos notebooks y comprueba IDs únicos, fechas válidas, montos no negativos y salida de outliers. No sobrescribe los archivos del repositorio. Las tasas de cambio son fijas y didácticas, no cotizaciones actuales.
